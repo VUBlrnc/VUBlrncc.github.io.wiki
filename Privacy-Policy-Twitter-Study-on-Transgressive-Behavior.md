@@ -45,4 +45,4 @@ Complaints with supervising authorities do not impede your right to lodge procee
 
 
 Transparency
-As the communication the present privacy policy towards the data subjects proves impossible or at least involves a disproportionate effort, the Student bases herself on the provisions of art. 14.5.b GDPR and publishes the present privacy policy [means/media/location of publication].
+As the communication the present privacy policy towards the data subjects proves impossible or at least involves a disproportionate effort, the Student bases herself on the provisions of art. 14.5.b GDPR and publishes the present privacy policy [https://github.com/VUBlrnc/VUBlrncc.github.io/wiki/Privacy-Policy-Twitter-Study-on-Transgressive-Behavior].
