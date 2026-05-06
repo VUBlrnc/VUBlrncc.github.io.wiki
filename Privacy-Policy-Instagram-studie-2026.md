@@ -14,11 +14,11 @@ De volgende categorieën persoonsgegevens worden verzameld:
 * Naam van de account
 * Informatie van de account
 * Posts gedeeld door het account
-* *De verzamelde gegevens worden niet gedeeld met derden, behalve met de promotor van het proefschrift om redenen van supervisie
-* *De data is verwerkt met de software 4CAT (4CAT – The 4CAT Capture & Analysis Toolkit), gehost op een server van de VUB. Deze onderzoek software gebruikt de data niet voor andere doelstellingen dan de analyse op vraag van de Student. 
-* *Type gegevens: Instagramposts
-* *Type verwerking: thematische analyse, descriptieve statistische analyse
-* *Land: België/Nederland
+* * De verzamelde gegevens worden niet gedeeld met derden, behalve met de promotor van het proefschrift om redenen van supervisie
+* * De data is verwerkt met de software 4CAT (4CAT – The 4CAT Capture & Analysis Toolkit), gehost op een server van de VUB. Deze onderzoek software gebruikt de data niet voor andere doelstellingen dan de analyse op vraag van de Student. 
+* * Type gegevens: Instagramposts
+* * Type verwerking: thematische analyse, descriptieve statistische analyse
+* * Land: België/Nederland
 
 ## De termijn(en) gedurende welke de (verschillende soorten) persoonsgegevens worden bewaard
 De persoonsgegevens worden maximaal 1 jaar bewaard, tenzij de betrokkene hiervan afwijkt door de persoonsgegevens te verwijderen of te verzoeken deze te verwijderen.
