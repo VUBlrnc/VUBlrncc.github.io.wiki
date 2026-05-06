@@ -11,15 +11,16 @@ De verwerkingsverantwoordelijke voor de verwerking van de gegevens van de betrok
 De student verzamelt alleen persoonsgegevens die openbaar beschikbaar zijn op sociale media. Het doel van de verwerking van uw gegevens is wetenschappelijk onderzoek in het kader van de masterstudie van de student om haar masterdiploma te behalen. De student beroept zich op haar gerechtvaardigd belang (Art. 6.1.f AVG & Art. 89 AVG) om relevante gegevens te verkrijgen voor analyse in het kader van haar eigen masterproef.
 Aangezien de gegevens openbaar beschikbaar zijn op sociale media en er geen ernstige inbreuk op de privacyrechten van de proefpersonen wordt verwacht, is de student van mening dat haar legitieme belangen zwaarder wegen dan de privacybelangen van de individuele persoon. Wel werd getracht de betrokken personen voorafgaand te contacteren, bij voorkeur via e-mail en indien dit niet haalbaar bleek via Instagram/Facebook, om hen te informeren over het onderzoek en hen de mogelijkheid te bieden toestemming te geven voor het gebruik van hun naam en/of een verzoek te geven voor anonimisatie.
 De volgende categorieën persoonsgegevens worden verzameld:
--	Naam van de account
--	Informatie van de account
--	Posts gedeeld door het account
-o	De verzamelde gegevens worden niet gedeeld met derden, behalve met de promotor van het proefschrift om redenen van supervisie
-o	De data is verwerkt met de software 4CAT (4CAT – The 4CAT Capture & Analysis Toolkit), gehost op een server van de VUB. Deze onderzoek software gebruikt de data niet voor andere doelstellingen dan de analyse op vraag van de Student. 
-o	Type gegevens: Instagramposts
-o	Type verwerking: thematische analyse, descriptieve statistische analyse
-o	Land: België/Nederland
-De termijn(en) gedurende welke de (verschillende soorten) persoonsgegevens worden bewaard
+* Naam van de account
+* Informatie van de account
+* Posts gedeeld door het account
+* * De verzamelde gegevens worden niet gedeeld met derden, behalve met de promotor van het proefschrift om redenen van supervisie
+* * De data is verwerkt met de software 4CAT (4CAT – The 4CAT Capture & Analysis Toolkit), gehost op een server van de VUB. Deze onderzoek software gebruikt de data niet voor andere doelstellingen dan de analyse op vraag van de Student. 
+* * Type gegevens: Instagramposts
+* * Type verwerking: thematische analyse, descriptieve statistische analyse
+* * Land: België/Nederland
+
+## De termijn(en) gedurende welke de (verschillende soorten) persoonsgegevens worden bewaard
 De persoonsgegevens worden maximaal 1 jaar bewaard, tenzij de betrokkene hiervan afwijkt door de persoonsgegevens te verwijderen of te verzoeken deze te verwijderen.
 
 ## Uw rechten
